@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    background-color: rgb(88, 12, 240);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "SN Pro", sans-serif;
+    ;
+
+}
+
+section {
+    background-color: rgb(54, 11, 95);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 5px 10px rgba(49, 60, 62, 0.532);
+}
+
+form {
+    padding: 20px;
+    
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+button {
+    margin-top: 10px;
+    background-color: azure;
+    color: rgba(40, 53, 58, 0.836);
+    border-radius: 10px;
+    border-color: rgba(31, 40, 43, 0.293);
+
+}
